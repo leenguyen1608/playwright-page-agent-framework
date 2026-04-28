@@ -1,0 +1,22 @@
+node_modules
+dist
+build
+coverage
+
+# Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/playwright/.auth/
+*.tsbuildinfo
+
+# Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.log
+
+# Env
+.env
+.env.local
